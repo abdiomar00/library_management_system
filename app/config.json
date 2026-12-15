@@ -1,0 +1,7 @@
+{
+  "host": "localhost",
+  "port": 3333,
+  "user": "student",
+  "password": "LocalStudent_2026!",
+  "database": "LibraryDB"
+}
